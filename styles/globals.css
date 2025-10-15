@@ -1,0 +1,55 @@
+/* app/globals.css */
+
+/* Import Tailwind base styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global body styles */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f3f4f6; /* Tailwind gray-100 */
+  color: #1f2937; /* Tailwind gray-800 */
+  margin: 0;
+  padding: 0;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  color: #3b82f6; /* Tailwind blue-500 */
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: #111827; /* Tailwind gray-900 */
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Form inputs */
+input, select {
+  outline: none;
+  transition: border-color 0.2s ease-in-out;
+}
+
+input:focus, select:focus {
+  border-color: #3b82f6; /* Tailwind blue-500 */
+}

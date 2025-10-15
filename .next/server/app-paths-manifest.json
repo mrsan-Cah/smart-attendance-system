@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/admin/dashboard/page": "app/admin/dashboard/page.js",
+  "/admin/dashboard/add-student/page": "app/admin/dashboard/add-student/page.js",
+  "/login/page": "app/login/page.js",
+  "/student/dashboard/page": "app/student/dashboard/page.js",
+  "/api/attendance/get/route": "app/api/attendance/get/route.js"
+}

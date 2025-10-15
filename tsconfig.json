@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    "target": "ESNext", // Use latest JS features
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ESNext"
+    ],
+    "allowJs": true, // Allow JS files
+    "skipLibCheck": true, // Skip type checking for node_modules
+    "strict": true, // Enable strict type checking
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true, // Don't emit compiled files (Next.js handles it)
+    "esModuleInterop": true,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true, // Faster incremental builds
+    "baseUrl": ".", // Base URL for imports
+    "paths": {
+      "@/*": [
+        "./*"
+      ] // Aliases @/ to project root
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.js",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

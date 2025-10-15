@@ -1,0 +1,69 @@
+/* app/styles/dashboard.css */
+
+/* Card container */
+.card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Table styles */
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-table th {
+  background-color: #16a34a; /* Tailwind green-600 */
+  color: #ffffff;
+  padding: 0.75rem;
+}
+
+.dashboard-table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #e5e7eb; /* Tailwind gray-200 */
+}
+
+.dashboard-table tr:nth-child(even) {
+  background-color: #f9fafb; /* Tailwind gray-50 */
+}
+
+/* Status colors */
+.status-present {
+  color: #16a34a; /* green-600 */
+  font-weight: 600;
+}
+
+.status-absent {
+  color: #dc2626; /* red-600 */
+  font-weight: 600;
+}
+
+/* Filter form */
+.dashboard-filters input,
+.dashboard-filters select {
+  border: 1px solid #d1d5db; /* gray-300 */
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+.dashboard-filters input:focus,
+.dashboard-filters select:focus {
+  border-color: #3b82f6; /* blue-500 */
+}
+
+/* Dashboard headings */
+.dashboard-heading {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #16a34a; /* Tailwind green-600 */
+  margin-bottom: 1rem;
+}
